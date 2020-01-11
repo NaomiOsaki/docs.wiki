@@ -6,6 +6,8 @@ Welcome to the docs wiki!
 
 - [変数・定数の宣言](declaration)
 
+- [スコープ](scope)
+
 - [プロパティ](property)
 
 - [オブジェクト](object)
