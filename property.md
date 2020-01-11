@@ -110,5 +110,7 @@ if (!('add' in info)) {
 実行結果 : プロパティaddは存在しません
 ```
 
+続き
+https://www.sejuku.net/blog/61326
 
 
