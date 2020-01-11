@@ -4,4 +4,6 @@ Welcome to the docs wiki!
 
 ## terms
 
+- [プロパティ](property)
+
 - [オブジェクト](object)
