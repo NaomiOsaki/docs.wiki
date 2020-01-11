@@ -14,7 +14,7 @@ console.log(name);//実行結果: kate
 name = "Jhon";
 console.log(name); //実行結果 : Jhon
 ```
-varはスコープを持たないが、letはブロックスコープを作る。
+varはスコープを持たないが、letはローカルスコープを作る。
 ```
 var x = 0;
 console.log(x); // 0
