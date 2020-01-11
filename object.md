@@ -1,4 +1,5 @@
 # オブジェクト
+## オブジェクトとは
 - データと処理をまとめて束にしたものが「オブジェクト」
 - オブジェクト = プロパティ + メソッド。
 - プロパティ = 名前と値がペアになっているデータ。文字や数字だけでなく配列を値に持つこともある。
@@ -10,3 +11,10 @@
 <img width="400" src="https://user-images.githubusercontent.com/55734672/71975196-a5e44c00-3256-11ea-82db-8c21132b8c84.png"><br>
 - 配列の要素にオブジェクトを使うこともできる。<br>
 <img width="400" src="https://user-images.githubusercontent.com/55734672/71976174-03799800-3259-11ea-9f42-fcc761b5085b.png"><br>
+
+## 記述法/オブジェクトリテラル
+- var myObject = {};
+
+## 記述法/new演算子
+- var myObject = new Object();
+- newを使うとObjectのインスタンス（コピーのようなもの）を作ることができ、myObjectとObjectは別のモノとして扱われる。
