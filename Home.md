@@ -4,6 +4,8 @@ Welcome to the docs wiki!
 
 ## terms
 
+- 変数・定数の宣言（declaration)
+
 - [プロパティ](property)
 
 - [オブジェクト](object)
