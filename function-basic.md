@@ -118,6 +118,6 @@ judge(2000);  // 貧乏
 ```
 
 ## 引用元
-https://techacademy.jp/magazine/5510#sec1
-https://www.sejuku.net/blog/31671
+- https://techacademy.jp/magazine/5510#sec1
+- https://www.sejuku.net/blog/31671
 
