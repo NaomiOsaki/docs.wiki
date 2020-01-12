@@ -14,4 +14,4 @@ Welcome to the docs wiki!
 
 - [関数の基本](function-basic)
 
-- [関数式](function-expressions)
+- [関数の定義](function-definitions)
