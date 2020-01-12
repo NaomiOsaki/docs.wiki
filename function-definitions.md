@@ -79,7 +79,7 @@ var hoge = function hoge2(){
 };
 hoge();
 ```
-プログラミングでは上記のような自分自身を実行させたりするものを『再帰的処理』と呼ばれる場合がある。
+プログラミングでは上記のような自分自身を実行させたりするものを『再帰的処理』と呼ぶ場合がある。
 ## 引用元
 - https://code-graffiti.com/functions-literal-in-javascript/
 - https://wp-p.info/tpl_rep.php?cat=js-intermediate&fl=r10
