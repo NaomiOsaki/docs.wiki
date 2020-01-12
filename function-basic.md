@@ -95,10 +95,27 @@ judge(2000); // 貧乏
 </script>
 ```
 ### 返り値returnを使う
-document.writeを使わず、判断結果の文字列を返すことができる。
+- document.writeを使わず、判断結果の文字列を返すことができる。
+- resultという変数に、判断結果の文字列「お金持ち」「普通」「貧乏」を代入して、最後にreturnでresultの変数に入っている値を返す
 ```
+<script>
+  function judge(money) {
+    let result;  
+    if (money > 5000) {
+      result = "お金持ち";
+    } else if (money > 3000){
+      result = "普通";
+    } else {
+      result = "貧乏";
+    }
+      return result;
+    }
 
-
+judge(10000); // お金持ち
+judge(4000);  // 普通
+judge(2000);  // 貧乏
+</script> 
+```
 
 ## 引用元
 https://techacademy.jp/magazine/5510#sec1
