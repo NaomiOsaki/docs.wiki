@@ -13,3 +13,5 @@ Welcome to the docs wiki!
 - [オブジェクト](object)
 
 - [new演算子](new-operator)
+
+- [関数の基本](function-basic)
