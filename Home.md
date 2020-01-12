@@ -2,7 +2,7 @@ Welcome to the docs wiki!
 
 # javascript
 
-- [変数・定数の宣言](declaration)
+- [変数・定数の宣言](variable-declaration)
 
 - [スコープ](scope)
 
