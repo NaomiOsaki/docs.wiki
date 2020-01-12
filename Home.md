@@ -13,3 +13,5 @@ Welcome to the docs wiki!
 - [new演算子](new-operator)
 
 - [関数の基本](function-basic)
+
+- [関数式](function-expressions)
