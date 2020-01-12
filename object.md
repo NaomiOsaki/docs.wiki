@@ -19,5 +19,5 @@
 - var myObject = new Object();
 - newを使うとObjectのインスタンス（コピーのようなもの）を作ることができ、myObjectとObjectは別のモノとして扱われる。
 
-## 引用元サイト
+## 引用元
 http://jsstudy.hatenablog.com/entry/2017/03/10/172049
