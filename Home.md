@@ -11,3 +11,5 @@ Welcome to the docs wiki!
 - [プロパティ](property)
 
 - [オブジェクト](object)
+
+- [new演算子](new-operator)
