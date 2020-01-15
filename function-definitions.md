@@ -79,7 +79,26 @@ var hoge = function hoge2(){
 };
 hoge();
 ```
+## 関数を値として扱う
+関数を値として扱うには後ろのカッコをつけずに書く。add(1, 2)ではなく、単にadd。
+```
+// 自分で定義する関数
+function add(a, b) {
+  return a + b;
+}
+
+// 定義した関数を変数に入れる
+const addFunc = add; // カッコはつけない！
+
+// JavaScriptに標準でついてる関数でもできる
+const myMax = Math.max; // max関数をmyMaxという変数に入れる
+
+// 呼び出してみる
+console.log(add(1, 2), addFunc(1, 2)); // どっちも3になる
+console.log(Math.max(1, 2), myMax(1, 2)); // どっちも2
+```
 プログラミングでは上記のような自分自身を実行させたりするものを『再帰的処理』と呼ぶ場合がある。
 ## 引用元
 - https://code-graffiti.com/functions-literal-in-javascript/
 - https://wp-p.info/tpl_rep.php?cat=js-intermediate&fl=r10
+- https://sbfl.net/blog/2019/02/08/javascript-callback-func/
