@@ -15,3 +15,5 @@ Welcome to the docs wiki!
 - [関数の基本](function-basic)
 
 - [関数の定義](function-definitions)
+
+- [コールバック関数](callback_function)
