@@ -16,4 +16,4 @@ Welcome to the docs wiki!
 
 - [関数の定義](function-definitions)
 
-- [コールバック関数](callback_function)
+- [コールバック関数](callback-function)
