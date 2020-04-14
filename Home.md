@@ -17,3 +17,7 @@ Welcome to the docs wiki!
 - [関数の定義](function-definitions)
 
 - [コールバック関数](callback-function)
+
+# Google Apps Script
+
+- [sendEmail](send-email)
